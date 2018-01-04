@@ -15,9 +15,9 @@
   * [Quick instructions for hosting a match server](https://github.com/Jawesome99/IW4x/wiki/Server#quick-instructions-for-hosting-a-match-server)
   * [Quick instructions for hosting a party server](https://github.com/Jawesome99/IW4x/wiki/Server#quick-instructions-for-hosting-a-party-server)
   * [Advanced server configuration](https://github.com/Jawesome99/IW4x/wiki/Server#quick-instructions-for-hosting-a-party-server)
-    * General
-      * Command line parameters
-      * Supported gametypes
+    * [General](https://github.com/Jawesome99/IW4x/wiki/Advanced-general-server-configuration)
+      * [Command line parameters](https://github.com/Jawesome99/IW4x/wiki/Advanced-general-server-configuration#command-line-parameters)
+      * [Supported gametypes](https://github.com/Jawesome99/IW4x/wiki/Advanced-general-server-configuration#supported-gametypes)
     * Match server
       * Server config
     * Party server
