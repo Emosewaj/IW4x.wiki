@@ -44,7 +44,7 @@ You have to fulfill the following requirements to be able to host a server for I
 ## Advanced server configuration
 Further information for advanced server configuration:
 
-[General](https://github.com/Jawesome99/IW4x/wiki/General)  
+[General](https://github.com/Jawesome99/IW4x/wiki/Advanced-general-server-configuration)  
 [Match server]()  
 [Party server]()
 
