@@ -80,22 +80,60 @@ Higher weights increase random selection chance.
 
 | paramter | default | valid | description |
 |---------------------------------------------|---------|----------|----------------------------|
-| `set scr_airdrop_ac130 <int>` | 3 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_ammo <int>` | 17 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_counter_uav <int>` | 15 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_emp <int>` | 1 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_harrier_airstrike <int>` | 7 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_helicopter <int>` | 7 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_helicopter_flares <int>` | 5 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_helicopter_minigun <int>` | 3 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_nuke <int>` | 0 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_precision_airstrike <int>` | 11 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_predator_missile <int>` | 12 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_sentry <int>` | 12 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_stealth_airstrike <int>` | 5 | 0 - 1000 | Configures drop chance for |
-| `set scr_airdrop_uav <int>` | 17 | 0 - 1000 | Configures drop chance for |
+| `set scr_airdrop_ac130 <int>` | 3 | 0 - 1000 | Configures drop chance for AC130 |
+| `set scr_airdrop_ammo <int>` | 17 | 0 - 1000 | Configures drop chance for ammo |
+| `set scr_airdrop_counter_uav <int>` | 15 | 0 - 1000 | Configures drop chance for Counter UAV |
+| `set scr_airdrop_emp <int>` | 1 | 0 - 1000 | Configures drop chance for EMP |
+| `set scr_airdrop_harrier_airstrike <int>` | 7 | 0 - 1000 | Configures drop chance for airstrike |
+| `set scr_airdrop_helicopter <int>` | 7 | 0 - 1000 | Configures drop chance for helicopter |
+| `set scr_airdrop_helicopter_flares <int>` | 5 | 0 - 1000 | Configures drop chance for helicopter flares |
+| `set scr_airdrop_helicopter_minigun <int>` | 3 | 0 - 1000 | Configures drop chance for helicopter minigun |
+| `set scr_airdrop_nuke <int>` | 0 | 0 - 1000 | Configures drop chance for nuke |
+| `set scr_airdrop_precision_airstrike <int>` | 11 | 0 - 1000 | Configures drop chance for precision airstrike |
+| `set scr_airdrop_predator_missile <int>` | 12 | 0 - 1000 | Configures drop chance for predator missile |
+| `set scr_airdrop_sentry <int>` | 12 | 0 - 1000 | Configures drop chance for sentry |
+| `set scr_airdrop_stealth_airstrike <int>` | 5 | 0 - 1000 | Configures drop chance for stealth bomber |
+| `set scr_airdrop_uav <int>` | 17 | 0 - 1000 | Configures drop chance for UAV |
 
 ## Emergency airdrop configuration
 Higher weights increase random selection chance.
 
->ToDo: Finish this
+| parameter | default | valid | description |
+|--------------------------------------------------|---------|----------|------------------------------------------------|
+| `set scr_airdrop_mega_ac130 <int>` | 2 | 0 - 1000 | Configures drop chance for AC130 |
+| `set scr_airdrop_mega_ammo <int>` | 12 | 0 - 1000 | Configures drop chance for ammo |
+| `set scr_airdrop_mega_counter_uav <int>` | 16 | 0 - 1000 | Configures drop chance for Counter UAV |
+| `set scr_airdrop_mega_emp <int>` | 0 | 0 - 1000 | Configures drop chance for EMP |
+| `set scr_airdrop_mega_harrier_airstrike <int>` | 5 | 0 - 1000 | Configures drop chance for airstrike |
+| `set scr_airdrop_mega_helicopter <int>` | 5 | 0 - 1000 | Configures drop chance for helicopter |
+| `set scr_airdrop_mega_helicopter_flares <int>` | 3 | 0 - 1000 | Configures drop chance for helicopter flares |
+| `set scr_airdrop_mega_helicopter_minigun <int> | 2 | 0 - 1000 | Configures drop chance for helicopter minigun |
+| `set scr_airdrop_mega_nuke <int>` | 0 | 0 - 1000 | Configures drop chance for nuke |
+| `set scr_airdrop_mega_precision_airstrike <int>` | 10 | 0 - 1000 | Configures drop chance for precision airstrike |
+| `set scr_airdrop_mega_predator_missile <int> | 14 | 0 - 1000 | Configures drop chance for predator missile |
+| `set scr_airdrop_mega_sentry <int>` | 16 | 0 - 1000 | Configures drop chance for sentry |
+| `set scr_airdrop_mega_stealth_airstrike <int>` | 3 | 0 - 1000 | Configures drop chance for stealth bomber |
+| `set scr_airdrop_mega_uav <int>` | 12 | 0 - 1000 | Configures drop chance for UAV |
+
+## Free for all gametype settings
+
+| parameter | default | valid | description |
+|---------------------------------------|---------|-----------|--------------------------------------------------------------------------|
+| `set scr_dm_scorelimit <int>` | 1500 | 0 - 99999 | Score limit to win the game |
+| `set scr_dm_timelimit <int>` | 10 | 0 - 999 | Duration in minutes for the game to end if the score limit isn't reached |
+| `set scr_dm_playerrespawndelay <int>` | 0 | -1 - 999 | -1 is no respawn delay, 0 is automatic, > 0 is X seconds |
+| `set scr_dm_numlives <int>` | 0 | 0 - 999 | Number of lives per Player, 0 for unlimited |
+| `set scr_dm_promode <int>` | 0 | 0 - 1 | Extra bullet damage *unconfirmed* |
+
+## Domination gametype settings
+
+| parameter | default | valid | description |
+|----------------------------------------|---------|-----------|--------------------------------------------------------------------------|
+| `set scr_dom_scorelimit <int>` | 200 | 0 - 99999 | Configure score limit to win the game |
+| `set scr_dom_timelimit <int>` | 60 | 0 - 999 | Duration in minutes for the game to end if the score limit isn't reached |
+| `set scr_dom_playerrespawndelay <int>` | -1 | -1 - 999 | -1 is no respawn delay, 0 is automatic, > 0 is X seconds |
+| `set scr_dom_waverespawndelay <int>` | 0 | 0 - 999 | Duration in seconds before the first respawn in each round |
+| `set scr_dom_numlives <int>` | 0 | 0 - 999 | Number of lives per Player, 0 for unlimited |
+| `set scr_dom_roundlimit <int>` | 1 | 0 - 999 | Rounds per game |
+| `set scr_dom_winlimit <int>` | 1 | 0 - 999 | Amount of wins needed to win a round-based game |
+| `set scr_dom_promode <int>` | 0 | 0 - 1 | Extra bullet damage *unconfirmed* |
