@@ -137,3 +137,118 @@ Higher weights increase random selection chance.
 | `set scr_dom_roundlimit <int>` | 1 | 0 - 999 | Rounds per game |
 | `set scr_dom_winlimit <int>` | 1 | 0 - 999 | Amount of wins needed to win a round-based game |
 | `set scr_dom_promode <int>` | 0 | 0 - 1 | Extra bullet damage *unconfirmed* |
+
+## Demolition gametype Settings
+
+| parameter | default | valid | description |
+|---------------------------------------|---------|-----------|--------------------------------------------------------------------------|
+| `set scr_dd_scorelimit <int>` | 2 | 0 - 99999 | Score limit needed to win |
+| `set scr_dd_timelimit <float>` | 2.5 | 0 - 999 | Duration in minutes for the game to end if the score limit isn’t reached |
+| `set scr_dd_roundswitch <int>` | 1 |  | Rounds before the teams switch sides |
+| `set scr_dd_bombtimer <float>` | 45 |  | Time the bomb takes to detonate |
+| `set scr_dd_defusetime <float>` | 5 |  | Time taken to defuse the bomb |
+| `set scr_dd_extratime <int>` | 3 |  |  |
+| `set scr_dd_numlives <int>` | 0 | 0 - 999 | Lives per player, 0 for unlimited |
+| `set scr_dd_planttime <float>` | 5 | 0 - 99 | Time it takes to plant a bomb in seconds |
+| `set scr_dd_roundlimit <int>` | 3 | 0 - 99 | Rounds the game is limited to, if there are no winners |
+| `set scr_dd_playerrespawndelay <int>` | 0 | -1 - 999 | -1 is no respawn delay, 0 is automatic, > 0 is X seconds |
+| `set scr_dd_promode <int>` | 0 | 0 - 1 | Extra bullet damage *unconfirmed* |
+
+## Search and destroy gametype settings
+
+| parameter | default | valid | description |
+|---------------------------------------|---------|-----------|--------------------------------------------------------------------------|
+| `set scr_sd_scorelimit <int>` | 1 | 0 - 99999 | Score limit required to win the game |
+| `set scr_sd_timelimit <float>` | 2.5 | 0 - 999 | Duration in minutes for the game to end if the score limit isn’t reached |
+| `set scr_sd_playerrespawndelay <int>` | -1 | -1 - 999 | -1 is no respawn delay, 0 is automatic, > 0 is X seconds |
+| `set scr_sd_waverespawndelay <int>` | 0 | 0 - 999 | Delay for first respawn |
+| `set scr_sd_numlives <int>` | 1 | 0 - 999 | Number of lives per player per game |
+| `set scr_sd_roundlimit <int>` | 0 | 0 - 99 | Rounds the game is limited to 0 for unlimited |
+| `set scr_sd_winlimit <int>` | 4 | 0 - 999 | amount of wins needed to win a round-based game |
+| `set scr_sd_roundswitch <int>` | 1 |  | after X rounds, switch sides |
+| `set scr_sd_bombtimer <int>` | 45 |  | Time taken for the bomb to detonate |
+| `set scr_sd_defusetime <int>` | 5 |  | Time taken to defuse the bomb |
+| `set scr_sd_multibomb <int>` | 0 | 0 - 1 | allow multiple people to ‘have the bomb’ |
+| `set scr_sd_planttime <int>` | 5 |  |  |
+| `set scr_sd_promode <int>` | 0 | 0 - 1 | Extra bullet damage *unconfirmed* |
+
+## Sabotage gametype settings
+
+| parameter | default | valid | description |
+|------------------------------------------|---------|-----------|-------------------------------------------------------------------------------------------|
+| `set scr_sab_scorelimit <int>` | 0 | 0 - 99999 | Score limit to win the match |
+| `set scr_sab_timelimit <int>` | 10 | 0 - 999 | Duration in minutes for the game to end if the score limit isn’t reached |
+| `set scr_sab_bombtimer <int>` | 45 |  | Duration in seconds the bomb takes to detonate |
+| `set scr_sab_defusetime <int>` | 5 |  | Time taken to defuse the bomb |
+| `set scr_sab_hotpotato <int>` | 0 |  | One bomb that the teams must fight over. One defending and one have to plant at the site. |
+| `set scr_sab_numlives <int>` | 0 | 0 - 999 | Number of lives players get |
+| `set scr_sab_planttime <int>` | 2.5 |  | Time taken to plant the bomb |
+| `set scr_sab_playerrespawndelay <float>` | 7.5 | -1 - 999 | Time before respawn |
+| `set scr_sab_roundlimit <int>` | 1 | 0 - 99 | Rounds per game |
+| `set scr_sab_roundswitch <int>` | 1 |  | Rounds needed to be played before the teams switch sides |
+| `set scr_sab_waverespawndelay <int>` | 0 | 0 - 999 | Time delay for first respawn before the game |
+| `set scr_sab_promode <int>` | 0 | 0 - 1 | Extra bullet damage *unconfirmed* |
+
+## Capture the flag gametype settings
+
+| parameter | default | valid | description |
+|----------------------------------------|---------|-----------|--------------------------------------------------------------------------|
+| `set scr_ctf_scorelimit <int>` | 3 | 0 - 99999 | Target score before the round ends |
+| `set scr_ctf_timelimit <int>` | 10 | 0 - 999 | Duration in minutes for the game to end if the score limit isn’t reached |
+| `set scr_ctf_numlives <int>` | 0 | 0 - 999 | Number of lives per player 0 for unlimited |
+| `set scr_ctf_playerrespawndelay <int>` | 0 | -1 - 999 | Respawn wait in seconds |
+| `set scr_ctf_roundlimit <int>` | 1 | 0 - 99 | How many rounds match would last |
+| `set scr_ctf_roundswitch <int>` | 1 |  | Rounds before the teams switch sides |
+| `set scr_ctf_waverespawndelay <int>` | 10 | 0 - 999 | Time delay for first respawn before the game |
+
+## One flag gametype settings
+
+| parameter | default | valid | description |
+|--------------------------------------------|---------|-----------|--------------------------------------------------------------------------|
+| `set scr_oneflag_scorelimit <int>` | 1 | 0 - 99999 | Target score before the round ends |
+| `set scr_oneflag_timelimit <int>` | 3 | 0 - 999 | Duration in minutes for the game to end if the score limit isn’t reached |
+| `set scr_oneflag_numlives <int>` | 0 | 0 - 999 | Number of lives per player, 0 for unlimited |
+| `set scr_oneflag_playerrespawndelay <int>` | 0 | -1 - 999 | Respawn wait in seconds |
+| `set scr_oneflag_roundlimit <int>` | 1 | 0 - 99 | How many rounds match would last |
+| `set scr_oneflag_roundswitch <int>` | 1 |  | Rounds before the teams switch sides |
+| `set scr_oneflag_waverespawndelay <int>` | 0 | 0 - 999 |  |
+
+## Headquarters gametype settings
+
+| parameter | valid | default | description |
+|-----------------------------------------|-------|-----------|-----------------------------------------------------------------------|
+| `set scr_koth_scorelimit <int>` | 250 | 0 - 99999 | Score limit to win the game |
+| `set scr_koth_timelimit <int>` | 10 | 0 - 999 | Duration in minutes the game will continue if the score isn’t reached |
+| `set scr_koth_numlives <int>` | 0 | 0 - 999 | Number of lives per game. 0 for unlimited. |
+| `set scr_koth_playerrespawndelay <int>` | 0 | -1 - 999 | Players respawn wait |
+| `set scr_koth_roundlimit <int>` | 1 | 0 - 99 | Rounds to be played |
+| `set scr_koth_roundswitch <int>` | 1 |  | Rounds to be played before teams switch sides |
+| `set scr_koth_winlimit <int>` | 1 | 0 - 999 | Rounds per game |
+| `set scr_koth_waverespawndelay <int>` | 0 | 0 - 999 | First respawn delay for each round |
+| `set scr_koth_proMode <int>` | 0 | 0 - 1 | Extra bullet damage *unconfirmed* |
+
+## Arena gametype settings
+
+| parameter | default | valid | description |
+|-----------------------------------|---------|-----------|-----------------------------------------------------------------------|
+| `set scr_arena_scorelimit <int>` | 1 | 0 - 99999 | Score limit to win the game |
+| `set scr_arena_timelimit <float>` | 2.5 | 0 - 999 | Duration in minutes the game will continue if the score isn’t reached |
+| `set scr_arena_numlives <int>` | 1 | 0 - 999 | Number of lives per game 0 for unlimited |
+| `set scr_arena_roundlimit <int>` | 0 | 0 - 99 | Rounds to be played |
+| `set scr_arena_roundswitch <int>` | 3 |  | Rounds before the teams switch sides |
+| `set scr_arena_winlimit <int>` | 4 | 0 - 999 | rounds per game |
+| `set scr_arena_promode <int>` | 0 | 0 - 1 | Extra bullet damage *unconfirmed* |
+
+## Global thermonuclear war gametype settings
+
+| parameter | default | valid | description |
+|-----------------------------------------|---------|-----------|-----------------------------------------------------------------------|
+| `set scr_gtnw_scorelimit <int>` | 100 | 0 - 99999 | Score limit to win the game |
+| `set scr_gtnw_timelimit <int>` | 6 | 0 - 999 | Duration in minutes the game will continue if the score isn’t reached |
+| `set scr_gtnw_numlives <int>` | 0 | 0 - 999 | Number of lives per game, 0 for unlimited |
+| `set scr_gtnw_playerrespawndelay <int>` | 0 | -1 - 999 | Players respawn wait |
+| `set scr_gtnw_roundlimit <int>` | 1 | 0 - 99 | Rounds to be played |
+| `set scr_gtnw_roundswitch <int>` | 0 |  | Rounds before the teams switch sides |
+| `set scr_gtnw_waverespawndelay <int>` | 0 | 0 - 999 | First respawn delay for each round |
+| `set scr_gtnw_winlimit <int>` | 1 | 0 - 999 | rounds per game |
+| `set scr_gtnw_promode <int>` | 0 | 0 - 1 | Extra bullet damage *unconfirmed* |
