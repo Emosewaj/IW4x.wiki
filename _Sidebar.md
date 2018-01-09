@@ -18,8 +18,8 @@
     * [General](https://github.com/Jawesome99/IW4x/wiki/Advanced-general-server-configuration)
       * [Command line parameters](https://github.com/Jawesome99/IW4x/wiki/Advanced-general-server-configuration#command-line-parameters)
       * [Supported gametypes](https://github.com/Jawesome99/IW4x/wiki/Advanced-general-server-configuration#supported-gametypes)
-    * Match server
-      * Server config
+    * [Match server](https://github.com/Jawesome99/IW4x/wiki/Advanced-match-server-configuration)
+      * [Server config](https://github.com/Jawesome99/IW4x/wiki/Advanced-match-server-configuration#server-config)
     * Party server
       * Server config
       * Playlist config
