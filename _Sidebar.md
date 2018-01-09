@@ -20,7 +20,7 @@
       * [Supported gametypes](https://github.com/Jawesome99/IW4x/wiki/Advanced-general-server-configuration#supported-gametypes)
     * [Match server](https://github.com/Jawesome99/IW4x/wiki/Advanced-match-server-configuration)
       * [Server config](https://github.com/Jawesome99/IW4x/wiki/Advanced-match-server-configuration#server-config)
-    * Party server
-      * Server config
-      * Playlist config
+    * [Party server](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration)
+      * [Server config](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration#server-config)
+      * [Playlist config](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration#playlist-config)
 * Mods
