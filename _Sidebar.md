@@ -23,4 +23,12 @@
     * [Party server](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration)
       * [Server config](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration#server-config)
       * [Playlist config](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration#playlist-config)
-* Mods
+* [Mods](https://github.com/Jawesome99/IW4x/wiki/Mods)
+  * [Create a mod](https://github.com/Jawesome99/IW4x/wiki/Create-a-mod)
+  * [Create a map](https://github.com/Jawesome99/IW4x/wiki/Create-a-map)
+    * [Requirements](https://github.com/Jawesome99/IW4x/wiki/Create-a-map#requirements)
+    * [Create a map](https://github.com/Jawesome99/IW4x/wiki/Create-a-map#create-a-map)
+    * [Convert a map](https://github.com/Jawesome99/IW4x/wiki/Create-a-map#convert-a-map)
+      * [Notes](https://github.com/Jawesome99/IW4x/wiki/Create-a-map#notes)
+      * [Conversion](https://github.com/Jawesome99/IW4x/wiki/Create-a-map#conversion)
+      * [Deployment](https://github.com/Jawesome99/IW4x/wiki/Create-a-map#deployment)
