@@ -54,6 +54,8 @@ Additionally, IW4x introduces new color codes for more fanciness:
 ^: Rainbow color.  
 ^; A color set by the server using the `sv_customTextColor` dvar.
 
+You can let the color of the nametag above your player model change by using `^^::`!
+
 ## Direct3D 9Ex
 Direct3D 9Ex is an improved version of Microsoft’s Direct3D 9<sup>[1]</sup>.
 
