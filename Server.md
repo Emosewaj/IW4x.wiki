@@ -13,6 +13,9 @@ A party<sup>[1]</sup> is a dedicated lobby, which uses a playlist for its config
 
 Because of that, a party server is ideal for a public game servers.
 
+>⚠️ Warning  
+Party servers are very buggy and instable, they **will** crash often and even with scripts the server might not properly restart. It is advised to not use party servers and stick to match servers instead!
+
 ### Match
 A match is a normal dedicated server, which uses a map rotation, ideal for private servers.
 
@@ -22,30 +25,30 @@ You have to fulfill the following requirements to be able to host a server for I
 * An internet connection
 * A clean installation of [Call of Duty: Modern Warfare 2](http://store.steampowered.com/app/10180)
 * [Notepad++](https://notepad-plus-plus.org/) to edit config files
-* [7-ZIP](http://www.7-zip.org/) to extract archives
+* [7-ZIP](http://www.7-zip.org/) to extract the [client files]()
 * Basic knowledge about your current operating system
 
 ## Quick instructions for hosting a match server
 * Copy your ‘Call of Duty Modern Warfare 2’ folder to another location
-* Extract the archive in your copied folder
-* Download the [📥 server.cfg](https://iw4xcachep26muba.onion.rip/wiki/_downloads/server.cfg) and place it in your ‘players’ folder
-* Download the [📥 startserver.bat](https://iw4xcachep26muba.onion.rip/wiki/_downloads/startserver.bat) and edit it
-* Forward the TCP and UDP port you put in `+set net_port <port>`
+* Extract the client files into your copied folder
+* Download the [📥 server.cfg](https://iw4xcachep26muba.onion.rip/wiki/_downloads/server.cfg) and place it in your ‘players’ folder, edit it to your needs
+* Download the [📥 startserver.bat](https://iw4xcachep26muba.onion.rip/wiki/_downloads/startserver.bat) and place it into the root, edit it as needed
+* Forward the TCP and UDP port you've specified in `+set net_port <port>`
 * Run the batch and have fun!
 
 ## Quick instructions for hosting a party server
 * Copy your ‘Call of Duty Modern Warfare 2’ folder to another location
-* Extract the archive in your copied folder
-* Download the [📥 server.cfg](https://iw4xcachep26muba.onion.rip/wiki/_downloads/server1.cfg) and place it in your ‘players’ folder
-* Download the [📥 startserver.bat](https://iw4xcachep26muba.onion.rip/wiki/_downloads/startserver1.bat) and edit it
-* Forward the TCP and UDP port you put in `+set net_port <port>` (UDP and TCP)
+* Extract the client files into your copied folder
+* Download the [📥 server.cfg](https://iw4xcachep26muba.onion.rip/wiki/_downloads/server1.cfg) and place it in your ‘players’ folder, edit it to your needs
+* Download the [📥 startserver.bat](https://iw4xcachep26muba.onion.rip/wiki/_downloads/startserver1.bat) and place it into the root, edit it as needed
+* Forward the TCP and UDP port you've specified in `+set net_port <port>`
 * Run the batch and have fun!
 
 ## Advanced server configuration
 Further information for advanced server configuration:
 
 [General](https://github.com/Jawesome99/IW4x/wiki/Advanced-general-server-configuration)  
-[Match server]()  
-[Party server]()
+[Match server](https://github.com/Jawesome99/IW4x/wiki/Advanced-match-server-configuration)  
+[Party server](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration)
 
 <sup>[1] A server starts per default as a party.</sup>
