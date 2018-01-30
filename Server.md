@@ -27,6 +27,7 @@ You have to fulfill the following requirements to be able to host a server for I
 * [Notepad++](https://notepad-plus-plus.org/) to edit config files
 * [7-ZIP](http://www.7-zip.org/) to extract the [client files]()
 * Basic knowledge about your current operating system
+* Common sense (in case of a public server)
 
 ## Quick instructions for hosting a match server
 * Copy your ‘Call of Duty Modern Warfare 2’ folder to another location
