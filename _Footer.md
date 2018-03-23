@@ -1,1 +1,1 @@
-Note: This information may or may not be accurate. If you have more accurate information, feel free to request an edit.
+Note: The information in this wiki may or may not be accurate. If you have more accurate information, feel free to request an edit.
