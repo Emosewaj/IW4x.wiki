@@ -32,3 +32,5 @@
       * [Notes](https://github.com/Jawesome99/IW4x/wiki/Create-a-map#notes)
       * [Conversion](https://github.com/Jawesome99/IW4x/wiki/Create-a-map#conversion)
       * [Deployment](https://github.com/Jawesome99/IW4x/wiki/Create-a-map#deployment)
+* Troubleshooting
+  * [Seeing few servers](https://github.com/Jawesome99/IW4x/wiki/Why-you-see-fewer-servers-than-others-on-IW4x)
