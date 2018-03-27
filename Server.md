@@ -45,6 +45,9 @@ You have to fulfill the following requirements to be able to host a server for I
 * Forward the TCP and UDP port you've specified in `+set net_port <port>`
 * Run the batch and have fun!
 
+>ℹ Information  
+If the above links don't work, you can download Zip files containing the files you need from [here](https://github.com/Jawesome99/IW4x/releases/latest)!
+
 ## Advanced server configuration
 Further information for advanced server configuration:
 
