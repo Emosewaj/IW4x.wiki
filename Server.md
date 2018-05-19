@@ -29,10 +29,9 @@ You have to fulfill the following requirements to be able to host a server for I
 * Basic knowledge about your current operating system
 * Common sense (in case of a public server)
 
->😡 Warning
-If you forget to remove the `<` and `>` around the port, tech support is legally allowed to call you retarded
-
 ## Quick instructions for hosting a match server
+>😡 Warning  
+If you forget to remove the `<` and `>` around the port, tech support is legally allowed to call you retarded
 * Copy your ‘Call of Duty Modern Warfare 2’ folder to another location
 * Extract the client files into your copied folder
 * Download the [📥 server.cfg](https://iw4xcachep26muba.onion.rip/wiki/_downloads/server.cfg) and place it in your ‘players’ folder, edit it to your needs
