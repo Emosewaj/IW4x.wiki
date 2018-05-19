@@ -14,7 +14,7 @@ A party<sup>[1]</sup> is a dedicated lobby, which uses a playlist for its config
 Because of that, a party server is ideal for a public game servers.
 
 >⚠️ Warning  
-Party servers are very buggy and instable, they **will** crash often and even with scripts the server might not properly restart. It is advised to not use party servers and stick to match servers instead!
+Party servers are very buggy and unstable, they **will** crash often and even with scripts the server might not properly restart. It is advised to not use party servers and stick to match servers instead!
 
 ### Match
 A match is a normal dedicated server, which uses a map rotation, ideal for private servers.
@@ -28,6 +28,9 @@ You have to fulfill the following requirements to be able to host a server for I
 * [7-ZIP](http://www.7-zip.org/) to extract the [client files]()
 * Basic knowledge about your current operating system
 * Common sense (in case of a public server)
+
+>😡 Warning
+If you forget to remove the `<` and `>` around the port, tech support is legally allowed to call you retarded
 
 ## Quick instructions for hosting a match server
 * Copy your ‘Call of Duty Modern Warfare 2’ folder to another location
