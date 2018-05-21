@@ -49,7 +49,7 @@ If you forget to remove the `<` and `>` around the port, tech support is legally
 * Run the batch and have fun!
 
 >ℹ Information  
-If the above links don't work, you can download Zip files containing the files you need from [here](https://github.com/Jawesome99/IW4x/releases/latest)!
+If the above links don't work, you can download Zip files containing the files you need from [here](https://github.com/Jawesome99/IW4x/releases/tag/0.5.4-server)!
 
 ## Advanced server configuration
 Further information for advanced server configuration:
