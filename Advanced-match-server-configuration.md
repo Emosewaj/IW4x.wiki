@@ -64,9 +64,7 @@ This is how you can configure your server to run as a match server. The configur
 
 | parameter | default | valid | description |
 |-----------------------------------------|---------|---------|----------------------------------------------------------------------------|
-| `set g_hardcore <int>` | 1 | 0 - 1 | Enable Hardcore Mode |
-| `set ui_hud_hardcore <int>` | 1 | 0 - 1 | Enable heads up display |
-| `set scr_hardcore <int>` | 1 | 0 - 1 | Enable Hardcore Mode |
+| `set g_hardcore <int>` | 0 | 0 - 1 | Enable Hardcore Mode |
 | `set scr_game_deathpointloss <int>` | 0 | 0 - 1 | Enable point loss on death |
 | `set scr_game_onlyheadshots <int>` | 0 | 0 - 1 | Enable only headshots mode. You can only kill players by taking headshots. |
 | `set scr_player_maxhealth <int>` | 30 | 0 - 100 | Percent of health players will have on respawn |
