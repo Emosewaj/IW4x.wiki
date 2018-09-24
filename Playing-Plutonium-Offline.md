@@ -7,10 +7,10 @@ https://drive.google.com/open?id=1I5nB10JktPM7ghsj4hWu_1H7JX1Kc8Lk
 If you only need the batch files, they are mirrored below:  
 
 *LaunchOfflineMultiplayer.bat*  
-```
+```bat
 start t6rmp.exe -offline
 ```
 *LaunchOfflineZombies.bat*  
-```
+```bat
 start t6rzm.exe -offline
 ```
