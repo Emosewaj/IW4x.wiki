@@ -1,3 +1,6 @@
+# This is **not** the official LAN patch, that one is still to be released!
+### This is merely shortcuts to let you run the client offline as well as a copy of the client files!
+
 Due to the shutdown of the Plutonium Project, the client can no longer be played online. Due to a fault in the official Plutonium Launcher, the games cannot be run in offline mode the ordinary way anymore either.
 
 Moderator H3X1C reuploaded the client files with batch files for offline play:  
