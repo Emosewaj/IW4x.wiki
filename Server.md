@@ -48,7 +48,7 @@ If you forget to remove the `<` and `>` around the port, tech support is legally
 * Forward the TCP and UDP port you've specified in `+set net_port <port>`
 * Run the batch and have fun!
 
->ℹ Information  
+## File mirrors
 If the above links don't work, you can download Zip files containing the files you need from [here](https://github.com/Jawesome99/IW4x/releases/tag/0.5.4-server)!
 
 ## Advanced server configuration
