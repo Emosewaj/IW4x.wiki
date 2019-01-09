@@ -24,6 +24,7 @@
       * [Server config](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration#server-config)
       * [Playlist config](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration#playlist-config)
     * [Docker](https://github.com/Jawesome99/IW4x/wiki/Docker)
+    * [IW4x Server API](https://github.com/Jawesome99/IW4x/wiki/IW4x-Server-API)  
     * [Gameserver file optimization](https://github.com/Jawesome99/IW4x/wiki/Gameserver-file-optimization)
     * [List of map names](https://github.com/Jawesome99/IW4x/wiki/List-of-map-names)
 * [Mods](https://github.com/Jawesome99/IW4x/wiki/Mods)
