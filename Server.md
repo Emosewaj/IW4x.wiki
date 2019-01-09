@@ -60,7 +60,7 @@ Further information for advanced server configuration:
 [Match server](https://github.com/Jawesome99/IW4x/wiki/Advanced-match-server-configuration)  
 [Party server](https://github.com/Jawesome99/IW4x/wiki/Advanced-party-server-configuration)  
 [Docker](https://github.com/Jawesome99/IW4x/wiki/Docker)  
-[API]()  
+[API](https://github.com/Jawesome99/IW4x/wiki/IW4x-Server-API)  
 [Gameserver file optimization](https://github.com/Jawesome99/IW4x/wiki/Gameserver-file-optimization)  
 [List of map names](https://github.com/Jawesome99/IW4x/wiki/List-of-map-names)
 
