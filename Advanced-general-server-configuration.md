@@ -33,3 +33,6 @@ General server configuration for advanced options.
 | gtnw         | Global Thermo-Nuclear War |
 
 Additional gametypes are possible with mods.
+
+## Supported maps  
+See [List of map names](https://github.com/Jawesome99/IW4x/wiki/List-of-map-names)
