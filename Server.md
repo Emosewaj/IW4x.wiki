@@ -49,7 +49,7 @@ If you forget to remove the `<` and `>` around the port, tech support is legally
 * Run the batch and have fun!
 
 ## File mirrors
-If the above links don't work, you can download Zip files containing the files you need from [here](https://github.com/Jawesome99/IW4x/releases/tag/0.5.4-server)!
+If the above links don't work, you can download Zip files containing the files you need from [here](https://github.com/Jawesome99/IW4x/releases/tag/0.6.0-server)!
 
 Alternatively, you can download the files individually from [here](https://github.com/Jawesome99/IW4x/tree/master/fileMirrors)
 
