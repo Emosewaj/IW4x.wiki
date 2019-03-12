@@ -35,16 +35,16 @@ If you forget to remove the `<` and `>` around the port, tech support is legally
 <sup><sup>In case you didn't get that, this means remove them.</sup></sup>
 * Copy your ‘Call of Duty Modern Warfare 2’ folder to another location
 * Extract the client files into your copied folder
-* Download the [📥 server.cfg](https://iw4xcachep26muba.onion.rip/wiki/_downloads/server.cfg) and place it in your ‘players’ folder, edit it to your needs
-* Download the [📥 startserver.bat](https://iw4xcachep26muba.onion.rip/wiki/_downloads/startserver.bat) and place it into the root, edit it as needed
+* Download the [📥 server.cfg](http://emosewaj.eu/download/server_match.cfg) and place it in your ‘players’ folder, edit it to your needs
+* Download the [📥 startserver.bat](emosewaj.eu/download/startserver_match.bat) and place it into the root, edit it as needed
 * Forward the TCP and UDP port you've specified in `+set net_port <port>`
 * Run the batch and have fun!
 
 ## Quick instructions for hosting a party server
 * Copy your ‘Call of Duty Modern Warfare 2’ folder to another location
 * Extract the client files into your copied folder
-* Download the [📥 server.cfg](https://iw4xcachep26muba.onion.rip/wiki/_downloads/server1.cfg) and place it in your ‘players’ folder, edit it to your needs
-* Download the [📥 startserver.bat](https://iw4xcachep26muba.onion.rip/wiki/_downloads/startserver1.bat) and place it into the root, edit it as needed
+* Download the [📥 server.cfg](http://emosewaj.eu/download/server_party.cfg) and place it in your ‘players’ folder, edit it to your needs
+* Download the [📥 startserver.bat](emosewaj.eu/download/startserver_party.bat) and place it into the root, edit it as needed
 * Forward the TCP and UDP port you've specified in `+set net_port <port>`
 * Run the batch and have fun!
 
