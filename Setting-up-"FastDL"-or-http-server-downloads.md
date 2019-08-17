@@ -48,3 +48,5 @@ sudo service nginx start
 ## Info
 - The files you put on the http downloads MUST be the same files that your server is using
 - If you get an error saying "Unable to download mod.iwd" when you try to join the server, the files are not in the correct place
+
+Thanks to Matrix#7801 for writing up this guide.
