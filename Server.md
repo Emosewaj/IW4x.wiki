@@ -25,7 +25,7 @@ You have to fulfill the following requirements to be able to host a server for I
 * An internet connection
 * A clean installation of [Call of Duty: Modern Warfare 2](http://store.steampowered.com/app/10180)
 * [Notepad++](https://notepad-plus-plus.org/) to edit config files
-* [7-ZIP](http://www.7-zip.org/) to extract the [client files]()
+* [7-ZIP](http://www.7-zip.org/) to extract the client files
 * Basic knowledge about your current operating system
 * Common sense (in case of a public server)
 
@@ -51,7 +51,7 @@ If you forget to remove the `<` and `>` around the port, tech support is legally
 ## File mirrors
 If the above links don't work, you can download Zip files containing the files you need from [here](https://github.com/Jawesome99/IW4x/releases/tag/0.6.0-server)!
 
-Alternatively, you can download the files individually from [here](https://github.com/Jawesome99/IW4x/tree/master/fileMirrors)
+Alternatively, you can download the files individually from [here](https://github.com/Jawesome99/IW4x/tree/master/files)
 
 ## Advanced server configuration
 Further information for advanced server configuration:
