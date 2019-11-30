@@ -9,7 +9,7 @@ You have to fulfill the following requirements to be able to create a custom map
 * The latest [mod tools](https://www.google.com/search?q=Call+of+Duty+4:+Modern+Warfare:+Mod-Tools) for *Call of Duty 4*
 * The latest **IW4x Client** installed in your *Modern Warfare 2* directory
 * The latest **IW3 exporter** installed in your *Call of Duty 4* directory
-* The latest **IW4x Mod-Builder** and both your *Call of Duty 4* and *Modern Warfare 2* paths configured in the settings
+* The latest [**IW4x Mod-Builder**](https://github.com/Jawesome99/IW4x/blob/master/files/mod%20tools.exe?raw=true) and both your *Call of Duty 4* and *Modern Warfare 2* paths configured in the settings
 
 ## Create a map
 
