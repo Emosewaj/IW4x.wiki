@@ -48,7 +48,7 @@ The following files can safely be modified (open them with 7-Zip or WinRAR):
 **`main\iw_00.iwd`**  
 Delete everything inside the file except `fileSysCheck.cfg`.
 
-**`iw4x\iw_dlc3_00.iwd`**  
+**`main\iw_dlc3_00.iwd`**  
 Inside the file delete the `images` and `sound` folder.
 
 **`main\iw_dlc4_00.iwd`**  
